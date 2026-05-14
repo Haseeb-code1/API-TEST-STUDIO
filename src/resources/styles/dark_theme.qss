@@ -1,0 +1,101 @@
+/* Modern Dark Theme for AI Code Reviewer */
+
+QMainWindow {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+QWidget {
+    background-color: transparent;
+    color: #cdd6f4;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+QFrame#Sidebar {
+    background-color: #181825;
+    border-right: 1px solid #313244;
+}
+
+QPushButton {
+    background-color: #313244;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    color: #cdd6f4;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #45475a;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #b4befe;
+}
+
+QTextEdit {
+    background-color: #11111b;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    padding: 10px;
+    color: #cdd6f4;
+    font-family: 'Consolas', 'Courier New', monospace;
+}
+
+QLabel#Title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #89b4fa;
+    margin-bottom: 20px;
+}
+
+QLabel#StatsValue {
+    font-size: 18px;
+    font-weight: bold;
+    color: #f5e0dc;
+}
+
+QLabel#StatsLabel {
+    font-size: 12px;
+    color: #9399b2;
+}
+
+QScrollArea {
+    border: none;
+}
+
+QScrollBar:vertical {
+    border: none;
+    background: #181825;
+    width: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #313244;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #45475a;
+}
+
+QTableWidget {
+    background-color: #11111b;
+    border: none;
+    gridline-color: #313244;
+}
+
+QHeaderView::section {
+    background-color: #181825;
+    padding: 4px;
+    border: 1px solid #313244;
+    color: #cdd6f4;
+    font-weight: bold;
+}
